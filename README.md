@@ -1,2 +1,2 @@
-# synergy-overseas
+# jaihind-equipments
 import export
