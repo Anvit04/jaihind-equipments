@@ -24,7 +24,7 @@ const Footer = () => {
 
                     <li className='__snpxD mb-4 '>
                       <span className='pt-1.5 leading-normal'><IoIosCall /></span>
-                      <div> <Link href='tel:+91 9244228801'> +91 9244228801 </Link> </div>
+                      <div> <Link href='tel:+91 8889114443'> +91 8889114443 </Link> </div>
                     </li>
 
                     <li className='__snpxD mb-4 '>
@@ -41,28 +41,28 @@ const Footer = () => {
 
                   <ul>
                     <li className='__snpxD '>
-                      <div><Link href='/contacts'> Enquiry </Link> </div>
+                      <div><Link href="/#ourProduct"> Products </Link> </div>
                     </li>
 
                     <li className='__snpxD '>
-                      <div><Link href='/certificates'> Certificates </Link> </div>
+                      <div><Link href="/#ourService"> Services </Link> </div>
                     </li>
 
                     <li className='__snpxD '>
-                      <div><Link href='/blogs'> Blogs </Link> </div>
+                      <div><Link href='#'> About Us </Link> </div>
                     </li>
 
                     <li className='__snpxD '>
-                      <div><Link href='#'>Specials</Link> </div>
+                      <div><Link href='#'>Enquiry</Link> </div>
                     </li>
 
-                    <li className='__snpxD '>
+                    {/* <li className='__snpxD '>
                       <div><Link href='#'>Site Map</Link> </div>
                     </li>
 
                     <li className='__snpxD '>
                       <div><Link href='/contacts'>Contact Us</Link> </div>
-                    </li>
+                    </li> */}
                   </ul>
                 </div>
               </div>

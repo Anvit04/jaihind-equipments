@@ -1473,20 +1473,28 @@ h1, h2, h3, h4, h5, h6 {
   flex-wrap: wrap;
 }
 .__commonTabBx.__frsh_cateTabx .react-tabs__tab-list {
-  height: 740px;
   width: 100%;
   flex-direction: row;
+  flex-wrap: wrap;
   gap: calc(var(--spacing) * 2);
-  overflow: auto;
   border-top-left-radius: 25px;
   border-bottom-left-radius: 25px;
   background-color: #f7f7f7;
   padding: calc(var(--spacing) * 9);
   @media (width >= 80rem) {
+    height: 740px;
+  }
+  @media (width >= 80rem) {
     width: 33.33%;
   }
   @media (width >= 80rem) {
     flex-direction: column;
+  }
+  @media (width >= 80rem) {
+    flex-wrap: nowrap;
+  }
+  @media (width >= 80rem) {
+    overflow: auto;
   }
 }
 .prdc_ctg_desc p {

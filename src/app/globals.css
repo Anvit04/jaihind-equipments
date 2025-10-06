@@ -353,7 +353,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .__commonTabBx.__frsh_cateTabx .react-tabs__tab-list {
-  @apply flex-row xl:flex-col bg-[#f7f7f7] p-9 rounded-tl-[25px] rounded-bl-[25px] w-full xl:w-[33.33%] gap-2  h-[740px] overflow-auto;
+  @apply flex-row xl:flex-col bg-[#f7f7f7] p-9 rounded-tl-[25px] rounded-bl-[25px] w-full xl:w-[33.33%] gap-2 flex-wrap xl:flex-nowrap  xl:h-[740px] xl:overflow-auto;
 }
 
 .prdc_ctg_desc p {
